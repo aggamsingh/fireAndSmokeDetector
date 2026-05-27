@@ -1,0 +1,4 @@
+.ipynb_checkpoints/
+fire-smoke-yolov8-1/
+optivue_fire/
+*.zip
